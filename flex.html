@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body
+        {
+            background-color: lightsteelblue;
+        }
+        .uper
+        {
+            height: 600px;
+            width: 1000px;
+            border: 2px solid;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            overflow: hidden;
+            border-radius: 20px;
+            background-color: rgb(30, 219, 219);
+
+        }
+        .tom
+        {
+            height: 350px;
+            width: 250px;
+            border: 2px solid;
+           
+            border-radius: 20px;
+        }
+        #t1
+        {
+            text-align: center;
+            background-color: rgb(145, 12, 134);
+            color: white;
+            animation: tt 3s ease-in-out infinite;
+            z-index: 2;
+
+        }
+        #t1 img
+        {
+           
+            height: 100px;
+            position: relative;
+            top: 5px;
+            border-radius: 50%;
+            
+            
+        }
+        #t2
+        {
+            text-align: center;
+            background-color: gold;
+            color: black;
+            animation: ttt 3s ease-in-out infinite;
+            z-index: 2;
+
+
+        }
+        #t2 img
+        {
+           
+            height: 100px;
+            position: relative;
+            top: 5px;
+            border-radius: 60%;
+            
+            
+        }
+        #t3
+        {
+            text-align: center;
+            background-color: orangered;
+            color: white;
+            animation: tttt 3s ease-in-out infinite;
+            z-index: 2;
+
+
+        }
+        #t3 img
+        {
+           
+            height: 100px;
+            position: relative;
+            top: 5px;
+            border-radius: 300%;
+            
+            
+        }
+        @keyframes tt{
+            0%{
+                transform: translateX(0px);
+            }
+            33%{
+                transform: translateX(330px);
+            }
+            66%{
+                transform: translateX(670px);
+            }
+            100%{
+                transform: translateX(0px);
+            }
+
+        }
+        @keyframes ttt{
+            0%{
+                transform: translateX(0px);
+            }
+            33%{
+                transform: translateX(330px);
+            }
+            66%{
+                transform: translateX(-330px);
+            }
+            100%{
+                transform: translateX(0px);
+            }
+   
+        }
+        @keyframes tttt{
+            0%{
+                transform: translateX(0px);
+            }
+            33%{
+                transform: translateX(-650px);
+            }
+            66%{
+                transform: translateX(-330px);
+            }
+            100%{
+                transform: translateX(0px);
+            }
+        }
+
+          
+    </style>
+</head>
+<body>
+    <div class="uper">
+        <div class="tom" id="t1">
+            <img src="pic.jpg" alt="">
+            <h1>learn about enviroment</h1>
+            <p>The enviroment refers to the natural world and condition in which living organism exist.it includes all external factors.</p>
+            <button>learn more</button>
+        </div>
+        <div class="tom" id="t2">
+            <img src="pic2.jpg" alt="">
+            <h1>learn about Socity</h1>
+            <p>Socity is a gruop of indiviual who share a common culture,values,institutions,and social relationships.</p>
+            <button>learn more</button>
+        </div>
+        <div class="tom" id="t3">
+            <img src="pic3.jpg" alt="">
+            <h1>learn about culture</h1>
+            <p>culture is the collection of beliefs, customs, values, tradition, behaviour and artifacts shared by a gruop of people.</p>
+            <button>learn more</button>
+        </div>
+    </div>
+</body>
+</html>
